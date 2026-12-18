@@ -324,3 +324,11 @@ Versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - ESLint + TypeScript strict mode across both workspaces
 - Winston structured logging
 - `README.md`, `PRD.md`, `CONTRIBUTING.md`
+
+
+
+- Added Fly.io static asset serving for the Next.js frontend build.
+- Configured Next.js image optimization with AVIF and WebP output formats and image caching.
+- Added Brotli, gzip, and deflate response compression to the Express API while excluding Server-Sent Events.
+- Added composite PostgreSQL indexes for community loan listings and account transaction history.
+- Added SQL scripts for identifying frequently executed queries, inspecting execution plans, and verifying index usage.
